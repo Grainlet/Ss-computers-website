@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SS Computers - Premium Laptops & Accessories</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #f8fafc;
+            color: #0f172a;
+        }
+        
+        .glass-card {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.18);
+            box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.1);
+            transition: all 0.3s ease;
+        }
+        
+        .glass-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 40px 0 rgba(31, 38, 135, 0.15);
+        }
+        
+        .gradient-text {
+            background-clip: text;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        
+        .product-card {
+            transition: all 0.3s ease;
+            border-radius: 12px;
+            overflow: hidden;
+        }
+        
+        .product-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        
+        .feature-icon {
+            width: 60px;
+            height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, #3b82f6 0%, #8b5cf6 100%);
+            color: white;
+            border-radius: 12px;
+            margin: 0 auto 20px;
+            font-size: 24px;
+        }
+        
+        .floating {
+            animation: float 6s ease-in-out infinite;
+        }
+        
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-15px); }
+            100% { transform: translateY(0px); }
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center space-x-2">
+                    <div class="w-10 h-10 rounded-full bg-gradient-to-r from-blue-500 to-purple-500 flex items-center justify-center">
+                        <span class="text-white font-bold">SS</span>
+                    </div>
+                    <span class="text-xl font-bold text-gray-800">SS Computers</span>
+                </div>
+                
+                
+                
+                <div class="flex items-center space-x-4">
+                    <button class="text-gray-600 hover:text-blue-500">
+                        
+                </div>
+            </div>
+        </div>
+    </nav>
+    
+    <!-- Hero Section -->
+    <section class="py-20 px-6">
+        <div class="container mx-auto">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-12 md:mb-0">
+                    <h1 class="text-4xl md:text-5xl font-bold mb-6 leading-tight">
+                        Premium Computing <span class="gradient-text bg-gradient-to-r from-blue-500 to-purple-500">Solutions</span>
+                    </h1>
+                    <p class="text-lg text-gray-600 mb-8 max-w-lg">
+                        Discover the perfect laptop for your needs at unbeatable prices. Experience cutting-edge technology with our premium collection. Remember We Have Included Only Cutting Edge Computers.
+                    </p>
+                    <div class="flex flex-wrap gap-4">
+                        <a href="tel:+919842951545" class="bg-gradient-to-r from-blue-500 to-purple-500 text-white px-6 py-3 rounded-lg font-semibold hover:opacity-90 transition shadow-lg">
+    Shop Now
+</a>
+<a href="tel:+919842951545" class="border border-gray-300 px-6 py-3 rounded-lg font-semibold text-gray-700 hover:bg-gray-100 transition">
+    Learn More
+</a>
+
+                    </div>
+                </div>
+                <div class="md:w-1/2 flex justify-center">
+                    <div class="relative">
+                        <div class="absolute -top-10 -left-10 w-64 h-64 rounded-full bg-blue-100 opacity-40"></div>
+                        <div class="absolute -bottom-10 -right-10 w-64 h-64 rounded-full bg-purple-100 opacity-40"></div>
+                        <div class="relative z-10 floating">
+                            <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1171&q=80" 
+                                 alt="Premium Laptop" 
+                                 class="w-full max-w-md rounded-xl shadow-xl">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+  
+<!-- AI Laptops Section -->
+<section class="py-16 px-6 bg-white">
+    <div class="container mx-auto">
+        <div class="text-center mb-12">
+            <h2 class="text-3xl font-bold">
+                <span class="gradient-text bg-gradient-to-r from-blue-500 to-purple-500">AI</span> Laptops
+            </h2>
+            <p class="text-gray-600 mt-2 max-w-2xl mx-auto">Cutting-edge AI-powered laptops for professionals and creators</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            <!-- AI Laptop 1 -->
+            <div class="product-card bg-white rounded-xl shadow-md overflow-hidden">
+                <div class="relative h-48 overflow-hidden">
+                    <img src="https://p1-ofp.static.pub//fes/cms/2025/08/29/qwhqlutehhykejtbgqn4kv5lvaikyx943141.png"
+                         alt="UX3405CA-PZ164WS" 
+                         class="w-full h-full object-cover transition duration-500 hover:scale-105">
+                </div>
+                <div class="p-6">
+                    <h3 class="text-lg font-bold mb-2">UX3405CA-PZ164WS</h3>
+                    <p class="text-gray-600 text-sm mb-4">Intel® Core™ Ultra 9 285H, 32GB LPDDR5, 1TB SSD, 14" OLED WQXGA+, Touch, Win 11 Home, Office 2024</p>
+                    <div class="flex justify-between items-center">
+                        <span class="font-bold text-blue-500">₹119,040</span>
+                        <a href="tel:+919876543210" class="text-sm bg-blue-500 text-white px-4 py-1 rounded hover:bg-blue-600 transition">View</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- AI Laptop 2 -->
+            <div class="product-card bg-white rounded-xl shadow-md overflow-hidden">
+                <div class="relative h-48 overflow-hidden">
+                    <img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTXL-7wNXQmyDNvDZDfe1Pj5D-F9UHWAWz56u2tV00hTLqSICG6pJLDqkAAc8j6qYpe1sDygYFNPmP3OLMAJz5V5vv4zg40H4LKTMlc8LDqXZvCVfK82sNkfTu4vlGUcWBMrSfWlWTrEw&usqp=CAc"
+                         alt="UX3405CA-PZ162WS" 
+                         class="w-full h-full object-cover transition duration-500 hover:scale-105">
+                </div>
+                <div class="p-6">
+                    <h3 class="text-lg font-bold mb-2">UX3405CA-PZ162WS</h3>
+                    <p class="text-gray-600 text-sm mb-4">Intel® Core™ Ultra 5 225H, 16GB LPDDR5, 1TB SSD, 14" OLED WQXGA+, Touch, Win 11 Home, Office 2024</p>
+                    <div class="flex justify-between items-center">
+                        <span class="font-bold text-blue-500">₹107,210</span>
+                        <a href="tel:+919876543210" class="text-sm bg-blue-500 text-white px-4 py-1 rounded hover:bg-blue-600 transition">View</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- AI Laptop 3 -->
+            <div class="product-card bg-white rounded-xl shadow-md overflow-hidden">
+                <div class="relative h-48 overflow-hidden">
+                    <img src="https://p1-ofp.static.pub//fes/cms/2025/04/04/95ictst7gj332wfl11t7z3e8zfceti849742.png"
+                         alt="G614JIR-N4062WS" 
+                         class="w-full h-full object-cover transition duration-500 hover:scale-105">
+                </div>
+                <div class="p-6">
+                    <h3 class="text-lg font-bold mb-2">G614JIR-N4062WS</h3>
+                    <p class="text-gray-600 text-sm mb-4">Intel i9-14900HX, RTX 4070 8GB, 16GB RAM, 1TB SSD, 16" QHD 240Hz, Win 11, Office 2021</p>
+                    <div class="flex justify-between items-center">
+                        <span class="font-bold text-blue-500">₹194,490</span>
+                        <a href="tel:+919876543210" class="text-sm bg-blue-500 text-white px-4 py-1 rounded hover:bg-blue-600 transition">View</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- AI Laptop 4 -->
+            <div class="product-card bg-white rounded-xl shadow-md overflow-hidden">
+                <div class="relative h-48 overflow-hidden">
+                    <img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTXL-7wNXQmyDNvDZDfe1Pj5D-F9UHWAWz56u2tV00hTLqSICG6pJLDqkAAc8j6qYpe1sDygYFNPmP3OLMAJz5V5vv4zg40H4LKTMlc8LDqXZvCVfK82sNkfTu4vlGUcWBMrSfWlWTrEw&usqp=CAc"
+                         alt="K3605VC-RP413WS" 
+                         class="w-full h-full object-cover transition duration-500 hover:scale-105">
+                </div>
+                <div class="p-6">
+                    <h3 class="text-lg font-bold mb-2">K3605VC-RP413WS</h3>
+                    <p class="text-gray-600 text-sm mb-4">Intel i5-13420H, RTX 3050 4GB, 16GB RAM, 512GB SSD, 16" WUXGA 144Hz, Win 11 Home, Office 2024</p>
+                    <div class="flex justify-between items-center">
+                        <span class="font-bold text-blue-500">₹61,770</span>
+                        <a href="tel:+919876543210" class="text-sm bg-blue-500 text-white px-4 py-1 rounded hover:bg-blue-600 transition">View</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Everyday Laptops Section -->
+<section class="py-16 px-6 bg-gray-50">
+    <div class="container mx-auto">
+        <div class="text-center mb-12">
+            <h2 class="text-3xl font-bold">
+                <span class="gradient-text bg-gradient-to-r from-blue-500 to-purple-500">Everyday</span> Laptops
+            </h2>
+            <p class="text-gray-600 mt-2 max-w-2xl mx-auto">Reliable performance for work, study, and entertainment</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            <!-- Everyday Laptop 1 -->
+            <div class="product-card bg-white rounded-xl shadow-md overflow-hidden">
+                <div class="relative h-48 overflow-hidden">
+                    <img src="https://in.store.asus.com/media/catalog/product/x/1/x1504vap_cl_slvr_fngrprnt__1_.png?quality=80&bg-color=255,255,255&fit=bounds&height=800&width=800&canvas=800:800"
+                         alt="X1504VAP-NJ2863WS" 
+                         class="w-full h-full object-cover transition duration-500 hover:scale-105">
+                </div>
+                <div class="p-6">
+                    <h3 class="text-lg font-bold mb-2">X1504VAP-NJ2863WS</h3>
+                    <p class="text-gray-600 text-sm mb-4">Intel Core 5 120U, 8GB DDR4, 512GB SSD, 15.6" FHD, Fingerprint, Backlit KB, Win 11 Home, Office 2024</p>
+                    <div class="flex justify-between items-center">
+                        <span class="font-bold text-blue-500">₹43,370</span>
+                        <a href="tel:+919876543210" class="text-sm bg-blue-500 text-white px-4 py-1 rounded hover:bg-blue-600 transition">View</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Everyday Laptop 2 -->
+            <div class="product-card bg-white rounded-xl shadow-md overflow-hidden">
+                <div class="relative h-48 overflow-hidden">
+                    <img src="https://p1-ofp.static.pub/medias/26650676120_IdeaPad_Slim_5_13_10_Cloud_Grey_202408151010271750307518105.png"
+                         alt="X1605VA-MB1627WS" 
+                         class="w-full h-full object-cover transition duration-500 hover:scale-105">
+                </div>
+                <div class="p-6">
+                    <h3 class="text-lg font-bold mb-2">X1605VA-MB1627WS</h3>
+                    <p class="text-gray-600 text-sm mb-4">Intel i5-13420H, 16GB RAM, 512GB SSD, 16" WUXGA, Backlit KB, Win 11 Home, Office 2024</p>
+                    <div class="flex justify-between items-center">
+                        <span class="font-bold text-blue-500">₹52,710</span>
+                        <a href="tel:+919876543210" class="text-sm bg-blue-500 text-white px-4 py-1 rounded hover:bg-blue-600 transition">View</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Everyday Laptop 3 -->
+            <div class="product-card bg-white rounded-xl shadow-md overflow-hidden">
+                <div class="relative h-48 overflow-hidden">
+                    <img src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcSd921SCb6T6Fr7HalsqJDuheJ22qqtzOSnICzWCHVoChjHhIlAdsblojd9nyHMllPKhha4gBVMhusyC5d2CNxtutYSf6DzJPxaBh8KdB0J9VB-7UjhOX1SPam7IZ8SlX-ha-tCOKFG&usqp=CAc"
+                         alt="E1504GA-NJ3321WS" 
+                         class="w-full h-full object-cover transition duration-500 hover:scale-105">
+                </div>
+                <div class="p-6">
+                    <h3 class="text-lg font-bold mb-2">E1504GA-NJ3321WS</h3>
+                    <p class="text-gray-600 text-sm mb-4">Intel Core i3-N305, 8GB DDR4, 512GB SSD, 15.6" FHD, Win 11 Home, Office 2024</p>
+                    <div class="flex justify-between items-center">
+                        <span class="font-bold text-blue-500">₹32,965</span>
+                        <a href="tel:+919876543210" class="text-sm bg-blue-500 text-white px-4 py-1 rounded hover:bg-blue-600 transition">View</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Everyday Laptop 4 -->
+            <div class="product-card bg-white rounded-xl shadow-md overflow-hidden">
+                <div class="relative h-48 overflow-hidden">
+                    <img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcTT0Ukd3gw-jgvBYZSCn294CN3oj1Qse6oegPbck17k7YDQQmWgn8HWUwXcu_ky_5aoLmuEORXEVY4nxHmkX_ovz9ZrxOYhRRjmJ0iFx3YFdYnOx2yagP6x58Ewg1kc9wucKRmxZ08KhJw&usqp=CAc"
+                         alt="X1404VA-NK761WS" 
+                         class="w-full h-full object-cover transition duration-500 hover:scale-105">
+                </div>
+                <div class="p-6">
+                    <h3 class="text-lg font-bold mb-2">X1404VA-NK761WS</h3>
+                    <p class="text-gray-600 text-sm mb-4">Intel Core i3-1315U, 8GB DDR4, 512GB SSD, 14" FHD, Backlit KB, Win 11 Home, Office 2024</p>
+                    <div class="flex justify-between items-center">
+                        <span class="font-bold text-blue-500">₹34,355</span>
+                        <a href="tel:+919876543210" class="text-sm bg-blue-500 text-white px-4 py-1 rounded hover:bg-blue-600 transition">View</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+    
+    <!-- Features Section -->
+    <section class="py-16 px-6 bg-white">
+        <div class="container mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold">Why Choose SS Computers</h2>
+                <p class="text-gray-600 mt-2 max-w-2xl mx-auto">We provide the best computing solutions with exceptional service</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+                <div class="text-center">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Premium Quality</h3>
+                    <p class="text-gray-600">
+                        Our products undergo rigorous testing to ensure durability and performance you can rely on.
+                    </p>
+                </div>
+                
+                <div class="text-center">
+                    <div class="feature-icon">
+                       
+                    </div>
+                   
+                </div>
+                
+                <div class="text-center">
+                    <div class="feature-icon">
+                        <i class="fas fa-truck"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Fast Delivery</h3>
+                    <p class="text-gray-600">
+                        Get your products delivered quickly with our efficient logistics network across the country.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Newsletter Section -->
+    <section class="py-16 px-6 bg-gradient-to-r from-blue-500 to-purple-500 text-white">
+        <div class="container mx-auto">
+            <div class="max-w-3xl mx-auto text-center">
+                <h2 class="text-3xl font-bold mb-4">Stay Updated</h2>
+                <p class="mb-8 opacity-90">
+                    Subscribe to our newsletter for the latest products, deals, and tech news.
+                </p>
+                
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <input type="email" 
+                           placeholder="Your email address" 
+                           class="flex-grow px-6 py-3 rounded-lg bg-white/20 border border-white/30 focus:outline-none focus:ring-2 focus:ring-white placeholder-white/70">
+                    <button class="bg-white text-blue-600 px-6 py-3 rounded-lg font-semibold hover:bg-gray-100 transition">
+                        Subscribe
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer class="py-16 px-6 bg-gray-900 text-gray-300">
+        <div class="container mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-10 mb-12">
+                <div>
+                    <div class="flex items-center mb-6">
+                        <div class="w-10 h-10 rounded-full bg-gradient-to-r from-blue-500 to-purple-500 flex items-center justify-center mr-3">
+                            <span class="text-white font-bold">SS</span>
+                        </div>
+                        <span class="text-xl font-bold text-white">SS Computers</span>
+                    </div>
+                    <p class="mb-6">
+                        Premium computing solutions for every need. Quality, performance, and innovation you can trust.
+                    </p>
+                    
+                    </div>
+                </div>
+                
+                <div>
+                    
+                  
+                </div>
+                
+                <div>
+                    
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-bold text-white mb-6">Contact Info</h4>
+                    <ul class="space-y-4">
+                        <li class="flex items-start">
+                            <i class="fas fa-map-marker-alt text-blue-400 mt-1 mr-3"></i>
+                            <span>SS Computer Service, Trichy Rd, Ravathur, Tamil Nadu, 641402, India</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-phone-alt text-blue-400 mr-3"></i>
+                            <span>9842951545</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-envelope text-blue-400 mr-3"></i>
+                            <span>sscomputers694@gmail.com</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-clock text-blue-400 mr-3"></i>
+                            <span>Mon-Sat: 9AM - 9PM
+<br> Sun: 10AM - 6PM</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="pt-8 border-t border-gray-800 text-center text-gray-500">
+                <p>© 2023 SS Computers. All rights reserved.</p>
+                <div class="flex flex-wrap justify-center space-x-6 mt-4">
+                    <a href="#" class="hover:text-white transition">Terms of Service</a>
+                    <a href="#" class="hover:text-white transition">Privacy Policy</a>
+                    <a href="#" class="hover:text-white transition">Cookie Policy</a>
+                    <a href="#" class="hover:text-white transition">Sitemap</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <script>
+        // Simple animation for product cards on scroll
+        document.addEventListener('DOMContentLoaded', function() {
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('animate-fade-in-up');
+                    }
+                });
+            }, {
+                threshold: 0.1
+            });
+            
+            document.querySelectorAll('.product-card').forEach(card => {
+                observer.observe(card);
+            });
+        });
+    </script>
+</body>
+</html>
